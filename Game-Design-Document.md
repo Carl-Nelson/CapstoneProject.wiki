@@ -5,21 +5,21 @@
 
 **Genre:** Learning game  
 
-**Target Audience: ** 
+**Target Audience:**
 * All Ages  
 * Deaf community  
 * Family/friends of someone in the ASL community  
 * Anyone who wants to learn and practice ASL 
 
 
-**Unique Selling Points: **
+**Unique Selling Points:**
 * Small number of ASL VR learning games  on the market 
 * Opportunity to grow the ASL community by teaching people ASL and giving them the ability to connect with other people in the ASL community   
 * ASL “world” in the metaverse  
 
 ## Product Design  
 
-**Product Description:  **
+**Product Description:**
 
 We will use 26 3D hand models to represent each letter of the alphabet. The application will be used solely with hand tracking. The user will be able to grab the hand model and move it/rotate it to get a complete look. With the hand tracking and VR headset camera, the user will copy the sign they see on the screen with their own hand. When the computer recognizes that the correct hand sign has been made, it will automatically move on to the next letter of the alphabet. In the learning mode, it will allow unlimited attempts to get the correct sign. Users will be able to manually select to move on to the next letter as well. A test mode will allow the user to test the knowledge they have learned from learning mode. The test mode will allow three failures before requiring a restart. The stretch goal for this product will be to introduce a game aspect to learning.   
 
